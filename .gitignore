@@ -1,0 +1,8 @@
+# Java class files
+*.class
+# Compiled Java modules
+*.jar
+# IDE files (IntelliJ, VS Code, etc.)
+.idea/
+*.iml
+.vscode/
